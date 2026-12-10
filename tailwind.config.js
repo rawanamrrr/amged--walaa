@@ -48,7 +48,7 @@ module.exports = {
       },
       fontFamily: {
         classic_script_mn: ["classic-script-mn", "Allura", "cursive"],
-        names: ["Great Vibes", "Allura", "cursive"],
+        names: ["Alex Brush", "Allura", "cursive"],
         span: ["span", "Cormorant Garamond", "Georgia", "serif"],
       },
     },
