@@ -4,8 +4,8 @@ import { useLanguage } from "@/i18n";
 export const HeroTitle = () => {
   const { t } = useLanguage();
   return (
-    <div className="relative text-white items-center box-border caret-transparent flex flex-col min-h-[auto] min-w-[auto] outline-[3px] text-center z-10 drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)]">
-      <Reveal as="p" trigger="intro" variant="up" duration={0.4} delay={0} className="text-sm box-border caret-transparent tracking-[4.9px] px-4 leading-5 min-h-[auto] min-w-[auto] outline-[3px] uppercase mb-4 md:text-lg md:tracking-[6.3px] md:leading-7">
+    <div className="relative w-full text-white items-center box-border caret-transparent flex flex-col min-h-[auto] min-w-[auto] outline-[3px] text-center z-10 drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)]">
+      <Reveal as="p" trigger="intro" variant="up" duration={0.4} delay={0} className="w-full text-center text-sm box-border caret-transparent tracking-[4.9px] px-4 ltr:pl-[calc(1rem+4.9px)] leading-5 min-h-[auto] min-w-[auto] outline-[3px] uppercase mb-4 md:text-lg md:tracking-[6.3px] md:ltr:pl-[calc(1rem+6.3px)] md:leading-7">
         {t("hero.weAreGettingMarried")}
       </Reveal>
       <div className="text-6xl box-border caret-transparent leading-[75px] min-h-[auto] min-w-[auto] outline-[3px] font-classic_script_mn md:text-8xl md:leading-[96px]">

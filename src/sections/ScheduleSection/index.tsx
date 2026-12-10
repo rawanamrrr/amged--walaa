@@ -1,4 +1,4 @@
-import { Moon, Sun } from "lucide-react";
+import { Clock } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
 import { useLanguage } from "@/i18n";
 
@@ -18,49 +18,36 @@ export const ScheduleSection = () => {
       </Reveal>
 
       <Reveal delay={0.15}>
-        <div className="mx-auto w-full max-w-md rounded-2xl bg-[#faf8f4] p-2.5 shadow-sm">
-          <div className="rounded-xl border border-[#4a3728]/15 px-5 py-8 text-center font-span md:px-7">
-            <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-2 md:gap-4">
-              <div>
-                <span className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-[#f1ebdf] text-[#654b38] ring-1 ring-[#4a3728]/10">
-                  <Sun size={20} strokeWidth={1.6} />
-                </span>
-                <p className="mb-1 text-[11px] uppercase tracking-[1.6px] text-[#4a3728]/65">
-                  {t("sch.startLabel")}
-                </p>
-                <p dir="ltr" className="text-2xl font-medium text-[#4a3728] md:text-3xl">
-                  {t("sch.startTime")}
-                </p>
-              </div>
+        <div className="mx-auto w-full max-w-md rounded-xl bg-[#faf8f4] px-4 py-8 text-center font-span shadow-sm sm:px-6">
+          <span className="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-full bg-[#e6e2d6] text-[#4a3728]">
+            <Clock size={24} strokeWidth={1.75} />
+          </span>
 
-              <div aria-hidden="true" className="flex flex-col items-center gap-2 pt-3">
-                <span className="rounded-full bg-[#654b38] px-2.5 py-0.5 text-[10px] font-medium uppercase tracking-[1.2px] text-[#faf8f4]">
-                  {t("sch.duration")}
-                </span>
-                <div className="flex items-center">
-                  <span className="h-1.5 w-1.5 rounded-full bg-[#4a3728]/30"></span>
-                  <span className="w-10 border-t border-dashed border-[#4a3728]/35 md:w-14"></span>
-                  <span className="h-1.5 w-1.5 rounded-full bg-[#4a3728]/30"></span>
-                </div>
-              </div>
-
-              <div>
-                <span className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-[#654b38] text-[#faf8f4] shadow-sm">
-                  <Moon size={19} strokeWidth={1.6} />
-                </span>
-                <p className="mb-1 text-[11px] uppercase tracking-[1.6px] text-[#4a3728]/65">
-                  {t("sch.endLabel")}
-                </p>
-                <p dir="ltr" className="text-2xl font-medium text-[#4a3728] md:text-3xl">
-                  {t("sch.endTime")}
-                </p>
-              </div>
+          <div className="mx-auto mb-5 grid max-w-xs grid-cols-[1fr_auto_1fr] items-center gap-4">
+            <div>
+              <p className="mb-1 text-xs uppercase tracking-[1.4px] text-[#4a3728]/70">
+                {t("sch.startLabel")}
+              </p>
+              <p dir="ltr" className="text-2xl font-medium text-[#4a3728]">
+                {t("sch.startTime")}
+              </p>
             </div>
 
-            <p className="mx-auto mt-6 border-t border-[#4a3728]/10 pt-5 max-w-xs text-sm leading-6 text-[#4a3728]/75">
-              {t("sch.note")}
-            </p>
+            <span aria-hidden="true" className="h-10 w-px bg-[#4a3728]/15"></span>
+
+            <div>
+              <p className="mb-1 text-xs uppercase tracking-[1.4px] text-[#4a3728]/70">
+                {t("sch.endLabel")}
+              </p>
+              <p dir="ltr" className="text-2xl font-medium text-[#4a3728]">
+                {t("sch.endTime")}
+              </p>
+            </div>
           </div>
+
+          <p className="whitespace-nowrap text-[11px] font-bold leading-5 text-[#4a3728]/90 sm:text-xs md:text-sm">
+            {t("sch.note")}
+          </p>
         </div>
       </Reveal>
     </section>

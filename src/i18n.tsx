@@ -74,7 +74,6 @@ const translations = {
     "sch.startTime": "3:00 PM",
     "sch.endLabel": "Ends",
     "sch.endTime": "7:00 PM",
-    "sch.duration": "4 Hours",
     "sch.note": "Our wedding celebration begins at 3:00 PM and concludes at 7:00 PM.",
   },
   ar: {
@@ -147,7 +146,6 @@ const translations = {
     "sch.startTime": "٣:٠٠ م",
     "sch.endLabel": "ينتهي الحفل",
     "sch.endTime": "٧:٠٠ م",
-    "sch.duration": "٤ ساعات",
     "sch.note": "يبدأ حفل زفافنا في تمام الساعة ٣:٠٠ مساءً ويختتم في تمام الساعة ٧:٠٠ مساءً.",
   },
 } as const;

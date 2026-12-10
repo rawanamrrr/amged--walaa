@@ -20,7 +20,7 @@ export const HeroSection = () => {
           variant="up"
           duration={0.4}
           delay={0.45}
-          className="text-white text-sm box-border caret-transparent tracking-[3.5px] px-4 leading-5 outline-[3px] uppercase drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)] md:text-lg md:tracking-[4.5px] md:leading-7"
+          className="w-full text-center text-white text-sm box-border caret-transparent tracking-[3.5px] px-4 ltr:pl-[calc(1rem+3.5px)] leading-5 outline-[3px] uppercase drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)] md:text-lg md:tracking-[4.5px] md:ltr:pl-[calc(1rem+4.5px)] md:leading-7"
         >
           {t("hero.date")}
         </Reveal>
