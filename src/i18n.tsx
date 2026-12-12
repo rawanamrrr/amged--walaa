@@ -6,6 +6,7 @@ export type Lang = "en" | "ar";
 const translations = {
   en: {
     "hero.weAreGettingMarried": "We are getting married",
+    "hero.swipe": "See the details",
     "overlay.tapToOpen": "Tap to open",
     "lang.switchTo": "Switch language",
     "count.days": "Days",
@@ -57,6 +58,7 @@ const translations = {
   },
   ar: {
     "hero.weAreGettingMarried": "نتشرف بدعوتكم لزفافنا",
+    "hero.swipe": "شوفوا التفاصيل",
     "overlay.tapToOpen": "اضغط للفتح",
     "lang.switchTo": "تغيير اللغة",
     "count.days": "أيام",

@@ -2,6 +2,7 @@ import { Reveal } from "@/components/Reveal";
 import { useLanguage } from "@/i18n";
 import { HeroVideo } from "@/sections/HeroSection/components/HeroVideo";
 import { HeroTitle } from "@/sections/HeroSection/components/HeroTitle";
+import { HeroSwipeHint } from "@/sections/HeroSection/components/HeroSwipeHint";
 
 export const HeroSection = () => {
   const { t } = useLanguage();
@@ -23,6 +24,7 @@ export const HeroSection = () => {
         >
           {t("hero.date")}
         </Reveal>
+        <HeroSwipeHint />
       </div>
     </section>
   );
