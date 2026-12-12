@@ -33,7 +33,20 @@ export const ScheduleSection = () => {
             {Array.from({ length: 12 }, (_, i) => {
               const [ax, ay] = polar(i, 84);
               const [bx, by] = polar(i, 90);
-              return <line key={i} x1={ax} y1={ay} x2={bx} y2={by} stroke={INK} strokeOpacity="0.4" />;
+              // The 3 o'clock tick marks the start time, so it is drawn darker and heavier.
+              const isStart = i === 3;
+              return (
+                <line
+                  key={i}
+                  x1={ax}
+                  y1={ay}
+                  x2={bx}
+                  y2={by}
+                  stroke={INK}
+                  strokeOpacity={isStart ? 1 : 0.4}
+                  strokeWidth={isStart ? 2 : 1}
+                />
+              );
             })}
             <image href={monogram} x="68" y="68" width="64" height="62" opacity="0.85" />
           </svg>
