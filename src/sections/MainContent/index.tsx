@@ -3,7 +3,6 @@ import { HeroSection } from "@/sections/HeroSection";
 import { CountdownSection } from "@/sections/CountdownSection";
 import { DayDetailsSection } from "@/sections/DayDetailsSection";
 import { ScheduleSection } from "@/sections/ScheduleSection";
-import { RsvpSection } from "@/sections/RsvpSection";
 import { FooterSection } from "@/sections/FooterSection";
 
 export const MainContent = () => {
@@ -14,7 +13,6 @@ export const MainContent = () => {
       <DayDetailsSection />
       <SectionDivider />
       <ScheduleSection />
-      <RsvpSection />
       <FooterSection />
     </main>
   );
