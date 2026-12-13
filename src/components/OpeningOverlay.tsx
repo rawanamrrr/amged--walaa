@@ -4,7 +4,10 @@ import { INTRO_FINISHED_EVENT, INTRO_OPENED_EVENT } from "@/sections/HeroSection
 import introVideo from "@/assets/intro-video.mp4";
 import introPoster from "@/assets/intro-poster.PNG";
 
-export const OpeningOverlay = ({ onStart }: { onStart?: () => void }) => {
+// Playback speed of the envelope video (1 = original).
+const INTRO_SPEED = 2.5;
+
+export const OpeningOverlay =({ onStart }: { onStart?: () => void }) => {
   const { t } = useLanguage();
   const videoRef = useRef<HTMLVideoElement>(null);
   const [started, setStarted] = useState(false);
@@ -35,6 +38,7 @@ export const OpeningOverlay = ({ onStart }: { onStart?: () => void }) => {
     if (video) {
       video.muted = false;
       video.currentTime = 0;
+      video.playbackRate = INTRO_SPEED;
       video.play().catch(close);
     }
   };
